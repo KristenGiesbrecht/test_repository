@@ -2,7 +2,7 @@
 
 ```
 bread
-cheese
+It's pronounced aSHume, not aSSume.
 bread
 ```
 

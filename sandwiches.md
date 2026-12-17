@@ -2,7 +2,7 @@
 
 ```
 bread
-It's pronounced aSSume, not aSHume.
+It's pronounced aSHume, not aSSume.
 bread
 ```
 
